@@ -1,3 +1,5 @@
+//Nagy Imre, 2025-10-21, II/E
+
 const ResearchController = {
     index(req, res) {
         res.json({

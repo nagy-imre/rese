@@ -9,7 +9,7 @@
     "dev": "nodemon app --watch app"
   },
   "keywords": [],
-  "author": "",
+  "author": "Nagy Imre, II/E",
   "license": "ISC",
   "dependencies": {
     "express": "^5.1.0"
